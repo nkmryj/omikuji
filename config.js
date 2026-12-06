@@ -1,10 +1,10 @@
 // 待ち画面の設定。Render の URL などはこのファイルだけに書く。
 window.OMIKUJI_CONFIG = {
   // 起こしに行く Render のサービス
-  renderUrl: 'https://cal-ics-generator.onrender.com',
+  renderUrl: 'https://nkmryj-apps.onrender.com',
 
   // 起動したら移動する先（renderUrl からのパス）
-  targetPath: '/cal_ics_generator',
+  targetPath: '/omikuji',
 
   // 起動確認に読み込む画像（renderUrl からのパス）。画像として読めたら起動済みとみなす
   pingPath: '/ping.png',
