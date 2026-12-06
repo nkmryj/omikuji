@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>おみくじ</title>
+  <meta name="description" content="AIが書くおみくじの入口。準備が整うまで、おみくじ筒を振ってお待ちください。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛩️</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <main class="stage" data-state="waiting">
+    <h1 class="title">おみくじ</h1>
+
+    <div class="shrine" aria-hidden="true">
+      <div class="tube">
+        <div class="stick"><span class="stick-no" id="stick-no">第一番</span></div>
+        <div class="tube-body"><span class="tube-label">御神籤</span></div>
+      </div>
+    </div>
+
+    <p class="message" id="message" aria-live="polite">おみくじ筒を振っています…</p>
+
+    <div class="progress" id="progress" role="progressbar" aria-label="準備の進み具合"
+         aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <p class="note" id="note">しばらく誰も来ていないと、準備に1分ほどかかります</p>
+
+    <div class="retry" id="retry" hidden>
+      <p>なかなか準備が整いませんでした。<br>時間をおいて、もう一度お試しください。</p>
+      <button type="button" class="retry-button" id="retry-button">もう一度試す</button>
+    </div>
+
+    <p class="demo-badge" id="demo-badge" hidden></p>
+
+    <noscript><p class="note">このページは JavaScript を使います。</p></noscript>
+  </main>
+</body>
+</html>
